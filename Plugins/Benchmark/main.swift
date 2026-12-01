@@ -48,7 +48,7 @@ struct Benchmark: CommandPlugin {
         let timings = lines[start + 1 ..< end].joined(separator: "\n")
         print(timings)
         
-        let readme = "# Advent of Code Swift 24\n\n\(timings)"
+        let readme = "# Advent of Code Swift 26\n\n\(timings)"
         try readme.write(toFile: "README.md", atomically: true, encoding: .utf8)
     }
 }

@@ -1,4 +1,4 @@
-// swift-tools-version: 6.2
+// swift-tools-version: 6.4
 import PackageDescription
 import CompilerPluginSupport
 
@@ -24,10 +24,10 @@ let package = Package(
 			.upToNextMajor(from: "1.6.2")),
 		.package(
 			url: "https://github.com/swiftlang/swift-format.git",
-			.upToNextMajor(from: "602.0.0")),
+			.upToNextMajor(from: "604.0.0")),
 		.package(
 			url: "https://github.com/swiftlang/swift-syntax.git",
-			.upToNextMajor(from: "602.0.0"))
+			.upToNextMajor(from: "604.0.0"))
     ],
     targets: [
         .macro(
