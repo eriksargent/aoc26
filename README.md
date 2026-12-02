@@ -2,4 +2,5 @@
 
 |Day|Part 1|Part 2|
 |---|------|------|
-|1|0.0003005 seconds|0.000270333 seconds|
+|1|0.000965167 seconds|0.000821 seconds|
+|2|5.5666e-05 seconds|9.175e-05 seconds|
