@@ -31,12 +31,11 @@ struct Day04: AdventDay {
         
         for line in lines {
             let length = line.count
-            for windowSize in 1...length {
+            candidate: for windowSize in 1...length {
                 let windows = line.chunks(ofCount: windowSize)
                 guard var checkWindow = windows.first else { break }
                 
-                var isMatch = true
-                for nextWindow in windows.dropFirst() where isMatch {
+                for nextWindow in windows.dropFirst() {
                     for (index, (lhs, rhs)) in zip(checkWindow, nextWindow).enumerated() {
                         if lhs == rhs || rhs == -1 {
                             continue
@@ -49,16 +48,13 @@ struct Day04: AdventDay {
                         }
                         
                         // Pattern doesn't work, break out
-                        isMatch = false
-                        break
+                        continue candidate
                     }
                 }
                 
-                if isMatch {
-//                    print("Line \(line) has a matching pattern of size \(windowSize): \(checkWindow)")
-                    count += windowSize
-                    break
-                }
+//                print("Line \(line) has a matching pattern of size \(windowSize): \(checkWindow)")
+                count += windowSize
+                break
             }
         }
         
@@ -75,12 +71,11 @@ struct Day04: AdventDay {
         var count = 0
         
         let length = line.count
-        for windowSize in 1...length {
+        candidate: for windowSize in 1...length {
             let windows = line.chunks(ofCount: windowSize)
             guard var checkWindow = windows.first else { break }
             
-            var isMatch = true
-            for nextWindow in windows.dropFirst() where isMatch {
+            for nextWindow in windows.dropFirst() {
                 for (index, (lhs, rhs)) in zip(checkWindow, nextWindow).enumerated() {
                     if lhs == rhs || rhs == -1 {
                         continue
@@ -93,16 +88,13 @@ struct Day04: AdventDay {
                     }
                     
                     // Pattern doesn't work, break out
-                    isMatch = false
-                    break
+                    continue candidate
                 }
             }
             
-            if isMatch {
-//                print("Line \(line) has a matching pattern of size \(windowSize): \(checkWindow)")
-                count += windowSize
-                break
-            }
+//            print("Line \(line) has a matching pattern of size \(windowSize): \(checkWindow)")
+            count += windowSize
+            break
         }
         
         return count
