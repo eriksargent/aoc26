@@ -2,12 +2,13 @@
 
 |Day|Part 1|Part 2|
 |---|------|------|
-|1|0.001995 seconds|0.001547667 seconds|
-|2|9.8042e-05 seconds|0.000220709 seconds|
-|3|0.0472565 seconds|0.166699542 seconds|
-|4|0.04820025 seconds|0.020287625 seconds|
-|5|0.000688708 seconds|0.679476042 seconds|
-|6|0.025818583 seconds|0.04835375 seconds|
-|7|0.03090475 seconds|0.68927275 seconds|
-|8|0.000299208 seconds|3.4e-05 seconds|
-|9|0.128295083 seconds|0.15571825 seconds|
+|1|0.001622584 seconds|0.001457125 seconds|
+|2|8.8166e-05 seconds|0.000210041 seconds|
+|3|0.048064 seconds|0.162747666 seconds|
+|4|0.047170875 seconds|0.019940833 seconds|
+|5|0.000658042 seconds|0.674034333 seconds|
+|6|0.025325083 seconds|0.045709333 seconds|
+|7|0.0296415 seconds|0.64050525 seconds|
+|8|0.000188458 seconds|2.9166e-05 seconds|
+|9|0.1324615 seconds|0.151432334 seconds|
+|10|0.005372834 seconds|49.454024499999996 seconds|
